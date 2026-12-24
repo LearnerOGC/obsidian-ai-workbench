@@ -1,0 +1,17 @@
+# Dependencies & build caches
+node_modules/
+plugin/node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+.vscode/
+.idea/
+
+# Local test vaults
+.tmp-test-vault/

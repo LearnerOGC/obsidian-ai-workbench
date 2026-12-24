@@ -1,0 +1,17 @@
+{
+  "name": "obsidian-ai-workbench",
+  "version": "1.0.0",
+  "description": "AI-ready Obsidian knowledge workbench plugin with native promotion & freshness triage, multi-tag explorer, project hub, and bidirectional knowledge weaving.",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit -skipLibCheck",
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "deploy": "python3 ../scripts/install.py --vault \"$VAULT_PATH\" --plugin-only"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "obsidian": "^1.7.2",
+    "typescript": "^5.7.2"
+  }
+}

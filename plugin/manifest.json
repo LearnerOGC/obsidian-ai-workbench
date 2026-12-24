@@ -1,0 +1,9 @@
+{
+  "id": "workbench-home",
+  "name": "AI Knowledge Workbench",
+  "version": "1.0.0",
+  "minAppVersion": "1.12.0",
+  "description": "AI-ready Obsidian knowledge workbench: semantic bento home, native promotion & freshness triage, multi-tag explorer, project hub, and bidirectional knowledge weaving.",
+  "author": "Obsidian AI Workbench Contributors",
+  "isDesktopOnly": true
+}
